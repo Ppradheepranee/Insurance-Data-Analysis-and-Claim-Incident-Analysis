@@ -126,6 +126,7 @@ o	Offer incentives for telematics adoption to monitor driving behavior.
 4.	Geographic Focus
 o	Strengthen underwriting policies in OH, IL, IN, VA, and NC, where claims are concentrated.
 ________________________________________
-Conclusion
+Conclusion :
+
 The analysis highlights that vehicle-related claims dominate insurance payouts, with middle-aged policyholders, specific occupations, and certain states driving the majority of risk. Strengthening fraud detection, tailoring premium models, and targeting high-risk customer segments will significantly improve risk management and profitability.
 
